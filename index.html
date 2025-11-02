@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In Aina Store — Layanan Pesanan Online</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="#">🛒 In Aina foodDrink</a>
+      <button class="btn btn-outline-warning position-relative" id="btnCart">
+        <i class="bi bi-cart-fill"></i> Keranjang
+        <span class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle" id="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="fw-bold">Selamat Datang di <span class="text-warning">In Aina foodDrink</span></h1>
+      <p class="lead mt-3">Temukan makanan minuman kesukaan anda ✨</p>
+      <a href="#produk" class="btn btn-warning btn-lg mt-3 fw-semibold">Lihat Produk</a>
+    </div>
+  </section>
+
+  <!-- Produk -->
+  <main class="container my-5" id="produk">
+    <h2 class="text-center fw-bold mb-4 text-warning">✨ Daftar Produk ✨</h2>
+    <div class="row" id="product-list"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 bg-dark text-light">
+    <p class="mb-0 fw-semibold">© 2025 In Aina foodDrink — Elegan, Modern, dan Terpercaya 🖤</p>
+  </footer>
+
+  <!-- Modal Keranjang -->
+  <div class="modal fade" id="cartModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-0">
+          <h5 class="modal-title text-warning fw-bold">🛍️ Keranjang Belanja</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div id="cart-items"></div>
+          <div class="text-end mt-3 border-top border-secondary pt-2">
+            <h5>Total: <span id="cart-total" class="text-warning">Rp0</span></h5>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button class="btn btn-outline-light" data-bs-dismiss="modal">Tutup</button>
+          <button class="btn btn-warning fw-bold" id="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Checkout -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-success text-white text-center">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">✅ Pesanan Berhasil</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p class="fs-5 mb-0">Terima kasih telah berbelanja di <strong>In Aina Store</strong>! 💛<br>Pesananmu akan segera diproses.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
